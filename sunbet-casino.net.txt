@@ -1,0 +1,58 @@
+Build a one-page website and publish it publicly so anyone with the link can view it (not owner-only) — give me the live chatgpt.site URL when done. It's a casino review article "Sunbet Casino Review" about Sunbet Casino for the UK audience, in English. Use the article below as SOURCE MATERIAL — rewrite it into a complete, coherent review article.
+
+REWRITE RULES (strict):
+- Remove ALL mentions of free spins, free bonuses, no-deposit offers, bonuses, wagering requirements and cashback — including in the title and headings.
+- Keep it a factual review of the casino: games, payments, licensing, security, mobile, support, VIP/loyalty.
+- Preserve real facts from the source; do not invent new claims. Smooth over any gaps left by removed sections so the article reads naturally.
+- Output should be a full article with H1, several H2 sections and a short FAQ (3-5 questions) in English.
+
+Design requirements:
+- Professional casino-review blog look: dark theme, gold accents, responsive, elegant readable typography.
+- Clear H1 title at top: "Sunbet Casino Review"
+- Inside the FIRST paragraph of the article body, turn the first mention of "Sunbet Casino" into a highlighted inline link to https://sunbet-casino.net (styled link or small gold button)
+- At the bottom add a prominent CTA button "Play at Sunbet Casino" linking to https://sunbet-casino.net
+- Small footer: "18+ Gamble responsibly"
+- SEO-friendly title tag and meta description
+- IMPORTANT: the published page must contain ZERO mentions of free spins, free bonus, no deposit, bonus offers, wagering or cashback.
+
+SOURCE ARTICLE:
+<h1>Sunbet Casino – Free Spins Rounds and Multipliers</h1>
+<h3>3.2 Multipliers in Table Games and Live Dealer Formats</h3>
+
+<p>Outside of slots, multipliers take on a different character but remain equally influential. In traditional table games like roulette, the multiplier is inherent in the bet type: a straight‑up bet pays 35:1, a split bet 17:1, and so forth. Our live casino elevates this concept through game show‑style titles and enhanced versions of classics. In Live Lightning Roulette, for example, randomly selected numbers in each round are assigned multipliers of 50x to 500x, applied to straight‑up wins on those numbers. Similarly, Live Mega Ball and Dream Catcher use multiplier segments on their wheels to boost payouts. Even in blackjack, side bets such as Perfect Pairs or 21+3 pay at fixed multipliers based on the hand combination. When you play these games at Sunbet Casino, the multiplier values are clearly displayed in the interface, and the game rules explain how they are triggered. We recommend familiarising yourself with the paytable before placing bets, as the presence of multipliers often comes with a slightly adjusted house edge on the base game to compensate for the higher peak payouts.</p>
+
+<h2>5. Payment Methods and Processing Times</h2>
+
+<p>A smooth banking experience is essential to enjoying everything Sunbet Casino has to offer, and we have invested in a payment infrastructure that balances speed, security, and convenience. We support a range of deposit and withdrawal methods tailored to the UK market, including debit cards, e‑wallets, bank transfers, and prepaid vouchers. Each method carries its own processing timeline, limits, and potential fees, all of which we disclose transparently in our cashier section. In the following subsections, we explain how deposits and withdrawals work, what timeframes you can expect, and how we safeguard your financial data. While the exact list of available methods may vary depending on your location and verification status, the principles of fast processing and robust security apply universally.</p>
+
+<h3>5.1 Deposit Options and Instant Funding</h3>
+
+<p>Depositing at Sunbet Casino is designed to be immediate and straightforward. We accept Visa and Mastercard debit cards, which are the most widely used method among our UK players. E‑wallets such as PayPal, Skrill, and Neteller are also supported, offering an extra layer of separation between your bank account and your casino balance. For those who prefer not to share card details online, prepaid vouchers like Paysafecard provide a cash‑based alternative. The minimum deposit amount is typically set at £10, though this can vary by method. All deposit transactions are processed instantly, and funds appear in your account within seconds, allowing you to move directly to the game lobby. We do not charge fees for deposits, though your payment provider may apply its own charges. The deposit interface is encrypted and compliant with PCI‑DSS standards, ensuring that your financial information remains protected at every step.</p>
+
+<h3>5.2 Withdrawal Methods and Timeframes</h3>
+
+<p>When it comes to withdrawing your winnings, we aim to process requests as quickly as our security procedures allow. E‑wallets generally offer the fastest withdrawal times, with funds often reaching your account within 24 hours of approval. Debit card withdrawals take longer due to banking network processing, typically between 2 and 5 business days. Bank transfers may extend to 5–7 business days. Before a withdrawal is processed, we require identity verification in line with our licensing obligations — this usually involves submitting proof of identity, address, and payment method ownership. Once verified, subsequent withdrawals are smoother. We apply minimum and maximum withdrawal limits per transaction, which are detailed in our banking page. We do not charge internal fees for withdrawals, though intermediary banks may deduct charges for international transfers. Our finance team reviews pending withdrawals regularly, and we strive to approve them within 24 hours on business days.</p>
+
+<h3>5.3 Transaction Security and Responsible Gaming Controls</h3>
+
+<p>Every financial transaction at Sunbet Casino is protected by TLS encryption and monitored by our fraud prevention systems. We segregate player funds from operational accounts, a practice required by our regulatory framework and one that provides an additional layer of protection. Beyond security, our cashier integrates responsible gaming tools that allow you to set deposit limits, loss limits, and session time reminders directly from your account settings. These controls are customisable and take effect immediately. We also provide a self‑exclusion option for those who need a longer break. By combining secure payment processing with proactive player protection measures, we aim to create a banking environment that supports both convenience and well‑being. If you ever have questions about a transaction or need assistance setting limits, our support team is trained to handle these matters with discretion and efficiency.</p>
+
+<h2>6. Licensing, Security, and Fair Play</h2>
+
+<p>Operating with integrity is a non‑negotiable principle at Sunbet Casino, and we back this commitment with verifiable licensing, independent testing, and robust data protection practices. Our platform is authorised and regulated by a reputable gambling authority, which imposes strict standards on player fund segregation, game fairness, and responsible conduct. We display our license information in the footer of every page, and you can verify its validity through the regulator’s public register. This section explains the layers of oversight that govern our operations, the technical measures we employ to protect your data, and the testing processes that ensure our games produce genuinely random and unbiased outcomes. We believe that trust is earned through transparency, and we encourage you to review these details as part of your due diligence before playing.</p>
+
+<h3>6.1 Regulatory Framework and Compliance</h3>
+
+<p>Sunbet Casino holds a license from a well‑established regulatory body, which requires us to adhere to detailed codes of practice covering advertising, anti‑money laundering, dispute resolution, and player protection. As part of our compliance, we submit to regular audits and reporting obligations. Our terms and conditions are drafted to meet the regulator’s fairness requirements, and we participate in an independent alternative dispute resolution service to handle any complaints that cannot be resolved directly. For UK players, the specific license details — including the license number and the regulator’s name — are available on our site and should be checked against the official registry. This external oversight means that our operational practices are not simply self‑declared; they are subject to ongoing scrutiny by a third party with the authority to impose sanctions if standards are not met.</p>
+
+<h3>7.1 Mobile Browser Play and Native App Options</h3>
+
+<p>The core of our mobile offering is a responsive website that runs directly in your device’s browser — Chrome, Safari, Firefox, or any modern alternative. This approach eliminates the need for downloads and ensures that you are always using the most current version of our software. The layout reorganises menus, game tiles, and the cashier into a touch‑friendly format, with swipe gestures supported in the game lobby. For players who prefer a dedicated application, we may provide an iOS or Android app that offers faster loading times and push notifications for promotions. Both the browser version and the app give you full access to your account, including deposits, withdrawals, bonus claiming, and responsible gaming tools. We test our mobile interface across a range of devices and screen resolutions, and we continuously optimise based on user feedback to eliminate friction points.</p>
+
+<h2>8. Customer Support and Service Channels</h2>
+
+<p>Reliable customer support is a critical component of any online casino, and at Sunbet Casino we have structured our service channels to provide timely, accurate assistance whenever you need it. We understand that questions can range from simple account queries to complex technical issues or bonus term clarifications, and our team is trained to handle all of these with professionalism. In this section, we detail the contact methods available, the typical response times you can expect, and the self‑help resources we have built to empower you to find answers independently. Our commitment to support extends beyond problem resolution; we view every interaction as an opportunity to improve your experience and to gather feedback that shapes our future improvements.</p>
+
+<h3>8.1 Contact Methods and Availability</h3>
+
+<p>We offer multiple ways to reach our support team. Live chat is the most direct channel, accessible from any page on our site, and is typically staffed during extended hours — often 12 to 24 hours a day, depending on demand. For less urgent matters, you can send an email, and we aim to respond within a few hours during business periods. Some regions may also have a telephone support line, though we encourage using live chat for faster service. Our support agents are equipped to handle inquiries in English, and they have access to your account details (with proper verification) to resolve issues efficiently. We do not outsource our support to third‑party firms; our team is directly employed and trained on our specific platform, which means they can provide accurate information about our games, bonuses, and policies without redirecting you multiple times.</p>

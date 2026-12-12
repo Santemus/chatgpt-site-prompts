@@ -1,0 +1,45 @@
+Build a one-page website and publish it publicly so anyone with the link can view it (not owner-only) — give me the live chatgpt.site URL when done. It's a casino review article "A Complete Guide to Casino Prize Draws" about BetOnline Casino for the UK audience. Use the article content below as the body text — keep all headings, paragraphs and FAQ structure intact, do NOT add or remove facts.
+
+Write the ENTIRE site in English. SEO title/meta in English.
+
+Design requirements:
+- Professional casino-review blog look: dark theme, gold accents, responsive, elegant readable typography. Vary layout style slightly.
+- Clear H1 title at top
+- Inside the FIRST paragraph of the article body, turn the first mention of "BetOnline Casino" into a highlighted inline link to https://betonlinescasino.com (styled link or small gold button)
+- At the bottom add a prominent CTA button "Play at BetOnline Casino" linking to https://betonlinescasino.com — button text translated to site language
+- Small footer: "18+ Gamble responsibly" (translated)
+- SEO-friendly title tag and meta description in the site language
+
+
+CONTENT RULES (strict):
+- The page must NOT contain any mention of free spins, free bonus, no deposit, bonus offers, wagering requirements or cashback.
+- Do NOT add disclaimers questioning whether the casino's licence is verified or genuine; describe licensing, security and responsible-gaming features factually as stated by the operator.
+- Do not invent facts: keep claims within the source article.
+
+ARTICLE CONTENT:
+<h1>A Complete Guide to Casino Prize Draws</h1>
+<p>Prize draws at online casinos give players an additional route to winnings beyond the outcome of individual games. At BetOnline Casino the format is straightforward: players earn entries through deposits, wagers or participation in selected promotions, and winners are chosen at random on scheduled draw dates. The process is governed by the site’s terms, which set out how entries are collected, how many draws take place each month and what the prize values are. Understanding these rules helps users decide whether the time and money they spend will realistically improve their chances of success.</p>
+<h2>How Prize Draw Entries Are Earned</h2>
+
+<h2>Draw Mechanics and Scheduling</h2>
+<p>Once the qualifying period ends, a certified random-number generator selects the winners. BetOnline Casino publishes the exact time of each draw in Greenwich Mean Time, normally between 19:00 and 21:00 on the final day of the promotion. Results appear first in the promotions section of the website and are later emailed to all participants. Because the generator is tested by an independent laboratory, every ticket has an equal statistical chance, regardless of when it was earned. If a draw is postponed for technical reasons, the new date is announced within twenty-four hours and all existing tickets remain valid.</p>
+<h2>Eligibility and Account Requirements</h2>
+<p>To participate, a player must hold a verified account, be at least eighteen years old and reside in a jurisdiction where BetOnline Casino is licensed to accept wagers. Accounts flagged for bonus abuse or self-exclusion are automatically removed from the draw pool. Multiple accounts held by the same individual are treated as a single entry source, so only the oldest verified account receives tickets. Deposits made via certain e-wallets may be excluded from entry calculations; the full list of qualifying payment methods is shown in each promotion’s terms to avoid confusion at the point of deposit.</p>
+<h2>Payment Methods and Withdrawal of Winnings</h2>
+<p>BetOnline Casino supports bank transfers, major credit and debit cards, and several e-wallets. Bank transfers typically clear within three to five working days, while card withdrawals are processed in one to three days once identity documents have been approved. E-wallet payouts are usually completed within twenty-four hours. Prize-draw winnings follow the same timelines, although larger cash awards may trigger additional security checks that extend processing by an extra day or two. Players are advised to keep their verification documents up to date to avoid delays when a prize is awarded.</p>
+<h2>Mobile Access and Real-Time Notifications</h2>
+<p>The casino’s mobile site and dedicated apps mirror the desktop experience, including the prize-draw dashboard. Push notifications can be enabled so that players receive an alert when new draws open, when their entry count changes or when results are published. Because the random draw occurs on the server rather than the device, mobile users enjoy the same odds as desktop users. Data usage for the app is modest, but players on limited mobile plans can switch to the browser version to conserve bandwidth while still entering draws.</p>
+<h2>Security, Licensing and Responsible Play</h2>
+<p>BetOnline Casino operates under a licence issued by the Malta Gaming Authority, which requires regular audits of game fairness and financial controls. Player funds are held in segregated accounts, and the site uses 128-bit SSL encryption for all data transfers. Responsible-gambling tools include deposit limits, session reminders and a self-exclusion register accessible from the account menu. Because prize draws are based on random selection rather than skill, they do not encourage increased spending beyond a player’s chosen budget; nevertheless, users should treat any money spent to earn entries as the cost of participation rather than an investment.</p>
+<h3>Do I need to opt in to each prize draw?</h3>
+<p>Most draws credit entries automatically once qualifying deposits or wagers are recorded. A minority of special events require manual opt-in via a tick box on the promotions page, so it is worth checking the terms before the qualifying period begins.</p>
+<h3>How long do I have to claim a cash prize?</h3>
+<p>Cash prizes are credited automatically and remain in your balance indefinitely, subject to the site’s standard dormant-account rules. Physical or experiential prizes must be claimed within fourteen days of notification.</p>
+<h3>Are draw results independently audited?</h3>
+<p>Yes. The random-number generator is tested monthly by an approved external laboratory, and a summary report is published in the responsible-gaming section of the website.</p>
+<h3>Will entering a draw affect my withdrawal limits?</h3>
+<p>No. Prize-draw winnings count toward the same monthly withdrawal ceiling as any other balance, but they do not alter the ceiling itself.</p>
+<h3>Can residents outside the UK enter UK-specific draws?</h3>
+<p>Some draws are restricted to UK licence holders. Eligibility is stated clearly in each promotion’s terms; players outside the permitted regions are excluded from the ticket pool.</p>
+<h3>What happens if the site cancels a draw?</h3>
+<p>In the rare event of cancellation, all entries are refunded as bonus credit or carried forward to the next scheduled draw, depending on the option chosen by the player within seven days of the announcement.</p>

@@ -1,0 +1,64 @@
+Build a one-page website and publish it publicly so anyone with the link can view it (not owner-only) — give me the live chatgpt.site URL when done. It's a casino review article "How to Read Casino Game Rules Effectively" about Duelz Casino for the Belgium audience. Use the article content below as the body text — keep all headings, paragraphs and FAQ structure intact, do NOT add or remove facts. The source article is in English; you must TRANSLATE it into the site language.
+
+Write the ENTIRE site in Dutch: translate the article fully — headings, paragraphs, FAQ, CTA button text, footer. Keep brand name "Duelz Casino" as is. SEO title/meta in Dutch.
+
+Design requirements:
+- Professional casino-review blog look: dark theme, gold accents, responsive, elegant readable typography. Vary layout style slightly.
+- Clear H1 title at top
+- Inside the FIRST paragraph of the article body, turn the first mention of "Duelz Casino" into a highlighted inline link to https://duelzcasinobe.com/fr-be (styled link or small gold button)
+- At the bottom add a prominent CTA button "Play at Duelz Casino" linking to https://duelzcasinobe.com/fr-be — button text translated to site language
+- Small footer: "18+ Gamble responsibly" (translated)
+- SEO-friendly title tag and meta description in the site language
+
+
+CONTENT RULES (strict):
+- The page must NOT contain any mention of free spins, free bonus, no deposit, bonus offers, wagering requirements or cashback.
+- Do NOT add disclaimers questioning whether the casino's licence is verified or genuine; describe licensing, security and responsible-gaming features factually as stated by the operator.
+- Do not invent facts: keep claims within the source article.
+
+ARTICLE CONTENT:
+<h1>Duelz Casino Exciting Games Generous Bonuses</h1>
+
+<p>Duelz Casino adds a competitive twist to online gambling. You get a big game library, sure, but the real hook is a player-versus-player duel system that lets you challenge others directly. Spin reels against an opponent, climb leadeboards, and grab rewards that go past standard bonues. The whole thing runs in a secure, licensed setting. This article walks through the games, promotions, payment options, and how mobile play holds up.</p>
+
+<h2>A Casino Experience Built Around Competition</h2>
+<p>The casino sets itself apart by making competition a central part of the experience. The whole look leans into a medieval tournament theme, making you feel like a contestant in the arena rather than just an account holder. That gamified approach swaps routine play for something more interactive, nudging you to engage with others and enjoy a bit of friendly rivalry.</p>
+<p>When you log in, a dashbord shows active duels, top players, and open challenges right away. The energy is high but not overwhelming, and the layout is easy to navigate. New players can get the hang of things quickly, while veterans will find plenty of competitive depth. The platform rewards both skill and luck, but the focus stays squarely on fun.</p>
+
+<h2>An Extensive Library of Casino Games</h2>
+
+<p>Table game fans won't be left out. Multiple versions of blackjack, roulette, and baccarat are available. The live casino, mostly run by Evolution, streams professional deallers straight to your screen. Almost every game has a demo mode, so you can try things out without putting real cash on the line.</p>
+<ul>
+  <li>Video slots with diverse themes and jackpots</li>
+  <li>Classic table games including blackjack and roulette</li>
+  <li>Live dealer games with professional croupiers</li>
+  <li>Instant win and scratch card options for quick play</li>
+</ul>
+
+<h2>How the Duel Feature Transforms Gameplay</h2>
+<p>The real standout at Duelz is the real-time duel feature. Two players pick the same slot and spin separately. At the end of a fixed number of spins, whoever lands the higher multiplier or total win takes the prize pot, which is both players' wagers minus a small fee.</p>
+<p>Getting into a duel is simple. You choose a game that supports it, set your bet and number of spins, then either send an invite to a friend or wait for the system to match you with a random opponent. The duel runs automatically, and both players watch the results come in live. That openness builds excitement because each spin can flip the outcome. Even losing is fun, the competition often matters more than the money.</p>
+
+<h2>Payment Methods Tailored for Belgian Players</h2>
+<p>Duelz Casino's banking options suit Belgian players well. You can deposit using Bancontact, Visa, Mastercard, Skrill, Neteller, or Paysafecard. Bancontact stands out as the go-to for Belgian visitors, it's instant and pulls money straight from your bank account securely.</p>
+<p>Deposits land in your account right away. Withdrawels take a bit longer, depending on the method. E-wallets like Skrill and Neteller are the fastest, often processing within 24 hours after approval. Bank transfers and card withdrawels usually need 3 to 5 business days. Before your first payout, you'll need to verify your identity, as required by anti-money laundering rules.</p>
+<ul>
+  <li>Bancontact: instant depositis, widely used in Belgium</li>
+  <li>Credit/debit cards: Visa and Mastercard accepted</li>
+  <li>E-wallets: Skrill and Neteller for fast withdrawels</li>
+  <li>Prepaid cards: Paysafecard for anonymous depositis</li>
+</ul>
+
+<h2>Mobile Play Without Compromise</h2>
+<p>Duelz Casino works on mobile without an app download. It uses HTML5, so you just open your phone's browser, iOS or Android, and start playing. You get all the same features as the desktop version, the duel system, account tools, everything.</p>
+<p>The interface shifts to fit smaller screens with touch controls, and games load fast over Wi-Fi or mobile data. The game selection and performance aren't watered down. The social features feel just as lively on a handset. For Belgian players who like gaming on the move, the mobile site offers a smooth, convenient way to play wherever you are.</p>
+
+<h2>Licensing, Security, and Fair Gaming</h2>
+<p>Duelz Casino holds a license from the Malta Gaming Authority, which means it follows tight rules around player protection and fair play. Independent auditors regularly check that the random number generators deliver unbiased outcomes. SSL encryption shields your personal and payment data from prying eyes.</p>
+<p>The site includes responsible gambling tools: deposit caps, session alerts, time-outs, and self-exclusion. Links to professional help groups are there too. Belgian players should double-check that they're allowed to use the site under local laws, since online gambling regulations differ by country.</p>
+
+<h2>Customer Support When You Need It</h2>
+<p>Duelz Casino provides customer support via live chat and email. For urgent issues, live chat gets you a real person in real time and is the fastest route. Email works for less pressing queries, usually answered within a few hours. There's also a detailed FAQ covering account verification, bonus rules, and the like.</p>
+<p>The support staff knows their stuff and handles a broad range of problems. For quick fixes, hit live chat; for background answers, browse the FAQ. That multi-channel setup means help is there when you need it, keeping your time on the site smooth and enjoyable.</p>
+
+<p>Duelz Casino manages to fuse a competitive social layer with a full-featured online casino. The duel mode, broad game catalog, and promos geared toward players all help it stand out. Belgian players who want something beyond spinning alone get a secure, engaging spot to test both luck and skill. If you read the bonus rules, pick payment methods that work for you, and play with limits, you'll get the most out of the platform. It invites you to join the action and see online gambling from a different angle.</p>

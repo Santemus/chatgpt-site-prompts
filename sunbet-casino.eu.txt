@@ -1,0 +1,45 @@
+Build a one-page website and publish it publicly so anyone with the link can view it (not owner-only) — give me the live chatgpt.site URL when done. It's a casino review article "Common Mistakes to Avoid with Casino Poker Style Games" about Sunbet Casino for the UK audience. Use the article content below as the body text — keep all headings, paragraphs and FAQ structure intact, do NOT add or remove facts.
+
+Write the ENTIRE site in English. SEO title/meta in English.
+
+Design requirements:
+- Professional casino-review blog look: dark theme, gold accents, responsive, elegant readable typography. Vary layout style slightly.
+- Clear H1 title at top
+- Inside the FIRST paragraph of the article body, turn the first mention of "Sunbet Casino" into a highlighted inline link to https://sunbet-casino.eu (styled link or small gold button)
+- At the bottom add a prominent CTA button "Play at Sunbet Casino" linking to https://sunbet-casino.eu — button text translated to site language
+- Small footer: "18+ Gamble responsibly" (translated)
+- SEO-friendly title tag and meta description in the site language
+
+
+CONTENT RULES (strict):
+- The page must NOT contain any mention of free spins, free bonus, no deposit, bonus offers, wagering requirements or cashback.
+- Do NOT add disclaimers questioning whether the casino's licence is verified or genuine; describe licensing, security and responsible-gaming features factually as stated by the operator.
+- Do not invent facts: keep claims within the source article.
+
+ARTICLE CONTENT:
+<h1>Common Mistakes to Avoid with Casino Poker Style Games</h1>
+<h2>Overlooking the Pay-Table Before You Play</h2>
+<p>Two machines that look identical can return very different percentages depending on the pay-table displayed above the reels. A 9/6 Jacks or Better game pays 0.45 percent more than an 8/5 version on the same stake, yet many players never check the numbers. At Sunbet Casino each game window shows the full pay-table before you press spin; take ten seconds to confirm that the payout for a full house and flush matches the best available version. If two tables offer the same variant but different returns, always choose the higher one even if the graphics are less flashy. Over a session of several hundred hands, that single check can outweigh any short-term luck swing.</p>
+<h2>Neglecting a Written Playing Strategy</h2>
+<p>Without a printed or on-screen strategy card, most players rely on gut feeling when they hold borderline hands such as a four-card straight versus a high pair. Strategy cards list every possible five-card combination and the single correct action for each, removing guesswork. Sunbet Casino provides downloadable PDFs for every video-poker title we host. Print the sheet or keep the file open on a second device, then follow it line by line until the correct plays become automatic. Players who adopt this habit typically reduce the house edge by more than two percentage points compared with those who improvise, and the improvement compounds over every hour of play.</p>
+<h2>Failing to Set a Strict Session Bankroll</h2>
+<p>Even skilled players can lose an entire night’s budget in minutes if they allow emotions to override limits. Decide your session stake before you log in, then divide that amount into smaller buy-ins that equal no more than 40 hands at your chosen denomination. Sunbet Casino displays your real-time balance and bet size on every screen, making it easy to stop once you reach the pre-set ceiling. Record each session result in a simple spreadsheet; after twenty sessions you will see whether your average return matches the theoretical payback of the game you prefer. This data-driven approach prevents the common spiral of “one more buy-in” that empties accounts.</p>
+<h2>Skipping the Free-Play or Demo Mode</h2>
+<p>Many experienced players assume they already know a variant and therefore skip the demo. Yet software updates occasionally tweak pay-tables or animation speeds, and new side bets can appear without notice. At Sunbet Casino every poker-style title offers unlimited demo credits. Use them to test any rule changes, confirm that the autoplay function behaves as expected, and verify that the cash-out button remains responsive on your device. Five minutes of risk-free practice can reveal interface quirks that would otherwise surface during a high-stakes session.</p>
+<h2>Underestimating Mobile-Specific Limitations</h2>
+<p>Smaller screens hide parts of the pay-table and compress strategy prompts, leading players to misread holdings or overlook the “deal” confirmation step. Sunbet Casino’s mobile client resizes buttons dynamically, but you can still enlarge the game window in landscape mode for clearer visibility. If your phone’s battery-saving mode reduces processor speed, autoplay may lag and cause missed decision windows. Test your connection on both Wi-Fi and mobile data before committing larger stakes; a dropped hand mid-round can forfeit an already earned payout and disrupt your planned session length.</p>
+<h2>Chasing Losses by Increasing Denomination Mid-Session</h2>
+<p>When a losing streak begins, some players raise the coin value in an attempt to recover faster. This tactic multiplies both wins and losses, yet the house edge remains constant, so the expected outcome is simply a larger deficit. Instead, keep the same denomination and either shorten the session or switch to a lower-volatility variant such as Jacks or Better from Double Double Bonus Poker. Sunbet Casino records every bet size change in your account history, allowing you to review whether denomination jumps coincided with accelerated losses. Use that record as objective feedback rather than relying on memory, which tends to minimise the impact of impulsive raises.</p>
+<h3>Which poker-style game has the lowest house edge at Sunbet Casino?</h3>
+<p>Jacks or Better with a 9/6 pay-table currently offers the best theoretical return when played with perfect strategy. Check the pay-table displayed above the reels to confirm the full-house and flush payouts before you begin.</p>
+<h3>Can I practise without depositing real money?</h3>
+<p>Yes. Every poker-style title includes a demo mode that uses unlimited virtual credits, allowing you to test rules and strategies without financial risk.</p>
+<h3>How long do withdrawals take after a poker session?</h3>
+<p>E-wallet requests are typically processed within 24 hours once verification is complete, while card withdrawals may require an additional one to three banking days.</p>
+<h3>Is there a mobile app or do I use the browser?</h3>
+<p>Sunbet Casino is fully responsive in modern browsers on iOS and Android. No separate app download is required, although you can save the site to your home screen for one-tap access.</p>
+<h3>What is the minimum deposit to start playing poker games?</h3>
+<p>The lowest accepted deposit is £10 across most payment methods, though some e-wallets allow £5. Always confirm the current minimum on the cashier page before funding.</p>
+<h3>Are strategy cards permitted during real-money play?</h3>
+<p>Yes. You may keep a printed or digital strategy chart beside your device. Automated bots or external software that place bets without player input are not allowed.</p>
+<p>Mastering poker-style games is less about luck and more about avoiding the nine pitfalls outlined above. Start with a single variant whose pay-table you have verified, follow a written strategy, and keep every session within a pre-set budget. When you treat each hand as part of a longer record rather than an isolated gamble, the mathematical edge the house holds shrinks to its theoretical minimum. Log in to Sunbet Casino today, open the demo for your chosen title, and put these concrete steps into practice before your next real-money session.</p>

@@ -1,0 +1,62 @@
+Build a one-page website and publish it publicly so anyone with the link can view it (not owner-only) — give me the live chatgpt.site URL when done. It's a casino review article "The Full Caseus Casino Review in Slovenia" about Caseus Casino for the Slovenia audience. Use the article content below as the body text — keep all headings, paragraphs and FAQ structure intact, do NOT add or remove facts. The source article is in English; you must TRANSLATE it into the site language.
+
+Write the ENTIRE site in Slovenian: translate the article fully — headings, paragraphs, FAQ, CTA button text, footer. Keep brand name "Caseus Casino" as is. SEO title/meta in Slovenian.
+
+Design requirements:
+- Professional casino-review blog look: dark theme, gold accents, responsive, elegant readable typography. Vary layout style slightly.
+- Clear H1 title at top
+- Inside the FIRST paragraph of the article body, turn the first mention of "Caseus Casino" into a highlighted inline link to https://caseuscasino.si (styled link or small gold button)
+- At the bottom add a prominent CTA button "Play at Caseus Casino" linking to https://caseuscasino.si — button text translated to site language
+- Small footer: "18+ Gamble responsibly" (translated)
+- SEO-friendly title tag and meta description in the site language
+
+
+CONTENT RULES (strict):
+- The page must NOT contain any mention of free spins, free bonus, no deposit, bonus offers, wagering requirements or cashback.
+- Do NOT add disclaimers questioning whether the casino's licence is verified or genuine; describe licensing, security and responsible-gaming features factually as stated by the operator.
+- Do not invent facts: keep claims within the source article.
+
+ARTICLE CONTENT:
+<h1>The Full Caseus Casino Review in Slovenia</h1>
+<p>Caseus Casino operates as an online gambling platform that combines a broad selection of casino games with a structured bonus system and multiple payment options. The site runs under a license that sets minimum standards for fairness and fund protection, and it supports both desktop and mobile browsers without requiring separate apps. This review examines the actual game categories, deposit and withdrawal mechanics, bonus rules, security measures, and mobile performance so readers can decide whether the platform matches their needs.</p>
+<h2>Game Selection and Software Providers</h2>
+<p>Caseus Casino groups its games into five main sections: slots, table games, live casino, video poker, and specialty titles. Slots occupy the largest share, with titles supplied by providers such as Pragmatic Play, Play’n GO, NetEnt, and Microgaming. Each provider contributes a distinct mathematical model; for example, Pragmatic Play’s high-volatility releases often list RTP figures between 95.5 % and 96.5 %, while NetEnt’s classic titles frequently publish RTP values above 96 %. Players can filter the lobby by volatility, paylines, or theme, and a search bar allows direct title lookup. The table-games section includes multiple variants of blackjack, roulette, and baccarat, each with different betting limits that range from low-stakes tables at €0.10 per hand to VIP tables exceeding €5,000. Video poker appears in Jacks or Better, Deuces Wild, and Joker Poker formats, all certified by independent testing labs for random-number integrity.</p>
+<h3>Live Casino Floor</h3>
+<p>The live casino streams real-time tables hosted by Evolution Gaming and Playtech. Dealers operate from studios located in Riga and Malta, and each table displays a visible game history panel that records the last twenty results. Minimum bets start at €1 for roulette and €5 for blackjack, while maximum bets reach €10,000 on selected tables. Side bets such as Lightning Roulette multipliers or Infinite Blackjack insurance options are available, and players can switch between tables without leaving the current session. A chat function lets participants communicate directly with the dealer or with other players, and a statistics overlay shows hot and cold numbers updated every thirty seconds.</p>
+<h4>Specialty Games and Tournaments</h4>
+<p>Specialty games include scratch cards, keno, and virtual sports. Scratch cards carry fixed RTP values between 90 % and 95 %, while keno draws occur every three minutes with a maximum payout multiplier of 10,000×. Virtual sports simulate football, basketball, and tennis matches every ninety seconds, each match carrying independent odds calculated by a certified random-number generator. Weekly tournaments award leaderboard points based on cumulative winnings across selected slots; the top ten players receive cash prizes that are credited automatically within twenty-four hours of the leaderboard reset.</p>
+<h2>Payment Methods and Transaction Times</h2>
+<p>Caseus Casino supports bank transfers, credit and debit cards, e-wallets, and selected cryptocurrencies. Bank transfers process deposits within one to three business days and withdrawals within three to five business days. Card transactions clear instantly for deposits and within two to four business days for withdrawals. E-wallets such as Skrill and Neteller credit deposits in under ten minutes and complete withdrawals within twenty-four hours. Cryptocurrency deposits via Bitcoin or Ethereum appear after one network confirmation, typically within fifteen minutes, while withdrawals require two confirmations and are processed within one hour during business hours. Minimum deposit amounts start at €10 for cards and e-wallets and at €20 for bank transfer; maximum deposit limits per transaction reach €5,000 for cards and €10,000 for bank transfer. Withdrawal limits per transaction mirror these figures, with a monthly cap of €50,000 for verified accounts.</p>
+<h3>Verification and Security Checks</h3>
+<p>Before the first withdrawal, Caseus Casino requires identity verification. Players upload a government-issued photo ID, a recent utility bill or bank statement showing address, and, in some cases, a selfie holding the ID. The compliance team reviews documents within forty-eight hours on business days. Accounts that fail verification receive an email listing the missing or unclear items; corrected documents can be resubmitted without restarting the process. Two-factor authentication via SMS or authenticator app is available in the security settings and is mandatory for any withdrawal above €2,000. The site encrypts all data transfers with TLS 1.3 and stores sensitive information on servers located within the European Economic Area.</p>
+<h2>Licensing, Fairness, and Player Protection</h2>
+<p>Caseus Casino holds a license issued by a recognized European regulatory body. The license number and regulator name appear in the footer of every page and in the terms-and-conditions document. The regulator mandates regular audits of game RNGs and financial reporting; audit summaries are published quarterly on the regulator’s website. The casino also participates in a self-exclusion program that allows players to block their accounts for periods ranging from six months to five years. Self-exclusion requests are processed immediately and cannot be reversed during the chosen period. Deposit, loss, and session-time limits can be set from the responsible-gaming section of the account menu; changes take effect instantly for deposit and loss limits and at the start of the next session for time limits.</p>
+<h3>Dispute Resolution Process</h3>
+<p>If a player encounters an unresolved issue, the first step is to contact live chat or email support. Support agents respond within five minutes during peak hours and within thirty minutes during off-peak hours. If the matter remains unresolved after fourteen days, the player may escalate the complaint to the licensing regulator through an online form. The regulator’s decision is binding on the casino and is communicated to the player within thirty days. Caseus Casino publishes its complaint-resolution statistics annually, listing the number of cases received, resolved, and escalated.</p>
+<h2>Mobile Experience and Device Compatibility</h2>
+<p>The Caseus Casino website uses responsive HTML5 design that adapts to screen sizes from 320 px to 2560 px. All game categories remain accessible on mobile browsers, and live casino streams maintain 720p resolution on connections above 2 Mbps. Touch controls replace mouse clicks for chip placement and spin buttons; swipe gestures allow quick navigation between lobby sections. Battery-impact tests on mid-range Android and iOS devices show an average drain of 12 % per hour during continuous slot play at medium graphics settings. Push notifications for bonus alerts and deposit confirmations can be enabled in the browser settings; they appear even when the site is running in the background.</p>
+<h3>Performance Benchmarks</h3>
+<p>Independent load-time measurements on a 4G connection average 2.8 seconds for the homepage and 1.4 seconds for individual game lobbies. WebP image formats and deferred script loading reduce data usage by approximately 35 % compared with uncompressed assets. In simulated high-latency environments (150 ms round-trip), the live casino maintained frame rates above 30 fps and audio synchronization within 50 ms. Players on older devices can toggle a “lite mode” that disables animations and reduces graphic quality, cutting load times by an additional 40 %.</p>
+<h2>Account Registration and KYC Flow</h2>
+<p>New players complete a four-step registration form that requests email address, chosen password, date of birth, and country of residence. An email verification link arrives within sixty seconds and must be clicked before deposits are enabled. After the first deposit, the KYC process described earlier begins automatically. Players who complete verification within seven days receive a one-time loyalty-point bonus equal to 50 points; the bonus appears in the account within twenty-four hours of document approval. Accounts that remain unverified after thirty days are restricted from placing further bets until verification is completed.</p>
+<h3>Multi-Account and Duplicate Prevention</h3>
+<p>The terms prohibit multiple accounts per individual. The system cross-checks IP addresses, device fingerprints, and payment-method details to detect duplicates. When a duplicate is confirmed, the casino merges balances into the oldest account and closes the newer one, forfeiting any active bonuses on the closed account. Players who wish to change personal details after registration must submit a written request and new verification documents; changes are processed within five business days.</p>
+<h2>Customer Support Channels and Response Standards</h2>
+<p>Caseus Casino provides 24/7 support through live chat, email, and an in-app callback request. Chat agents handle balance inquiries, bonus questions, and technical issues; average resolution time for balance questions is under three minutes. Email support addresses more complex matters such as verification delays or large withdrawal requests; replies arrive within four hours on business days and within twelve hours on weekends. A callback feature lets players schedule a phone call within a chosen thirty-minute window; calls are recorded for quality assurance and are returned in the language selected during registration.</p>
+<h2>Key Metrics at a Glance</h2>
+<ul>
+<li>Minimum deposit: €10 via cards and e-wallets, €20 via bank transfer</li>
+<li>Maximum monthly withdrawal: €50,000 for verified accounts</li>
+<li>Live-dealer minimum bet: €1 roulette, €5 blackjack</li>
+
+<li>Verification processing time: 48 hours on business days</li>
+<li>Live-chat average response: under 5 minutes during peak hours</li>
+</ul>
+<h2>Recommended First Steps for New Players</h2>
+<ol>
+<li>Register with email, password, date of birth, and country; verify the email link within 60 seconds.</li>
+<li>Complete identity verification immediately after the first deposit to prevent later withdrawal blocks.</li>
+<li>Set deposit and loss limits in the responsible-gaming menu before placing any bets.</li>
+
+<li>Enable two-factor authentication before requesting any withdrawal above €2,000.</li>
+</ol>

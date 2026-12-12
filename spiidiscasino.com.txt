@@ -1,0 +1,56 @@
+Build a one-page website and publish it publicly so anyone with the link can view it (not owner-only) — give me the live chatgpt.site URL when done. It's a casino review article "A Player's Introduction to Video Poker" about Spiidi Casino for the UK audience. Use the article content below as the body text — keep all headings, paragraphs and FAQ structure intact, do NOT add or remove facts.
+
+Write the ENTIRE site in English. SEO title/meta in English.
+
+Design requirements:
+- Professional casino-review blog look: dark theme, gold accents, responsive, elegant readable typography. Vary layout style slightly.
+- Clear H1 title at top
+- Inside the FIRST paragraph of the article body, turn the first mention of "Spiidi Casino" into a highlighted inline link to https://spiidiscasino.com (styled link or small gold button)
+- At the bottom add a prominent CTA button "Play at Spiidi Casino" linking to https://spiidiscasino.com — button text translated to site language
+- Small footer: "18+ Gamble responsibly" (translated)
+- SEO-friendly title tag and meta description in the site language
+
+
+CONTENT RULES (strict):
+- The page must NOT contain any mention of free spins, free bonus, no deposit, bonus offers, wagering requirements or cashback.
+- Do NOT add disclaimers questioning whether the casino's licence is verified or genuine; describe licensing, security and responsible-gaming features factually as stated by the operator.
+- Do not invent facts: keep claims within the source article.
+
+ARTICLE CONTENT:
+<h1>A Player's Introduction to Video Poker</h1>
+<p>Video poker combines the structure of traditional poker with the speed of a slot machine. At Spiidi Casino, players can choose from multiple variants, each with its own pay-table and house edge. The format rewards skill because optimal decisions reduce the casino's advantage, and the games run on certified random number generators that meet UK regulatory standards. This introduction explains how the games work, what payout structures to expect, and how the site supports different deposit and withdrawal methods, device types and responsible gambling tools.</p>
+<h2>Video Poker Variants Available at Spiidi Casino</h2>
+<p>Spiidi Casino offers Jacks or Better, Deuces Wild, Joker Poker and Double Double Bonus Poker. Jacks or Better pays out on a pair of jacks or higher, and the standard pay-table returns 99.54 percent when played correctly. Deuces Wild treats every two as a wild card, changing hand rankings and creating more frequent payouts, yet the theoretical return can fall below 98 percent if the pay-table is not the full-pay version. Joker Poker adds a single joker that substitutes for any card, and the pay-table adjusts accordingly. Double Double Bonus Poker increases awards for four-of-a-kind hands that include an ace, but the pay-table must be examined line by line to confirm the exact return percentage.</p>
+<p>Each variant loads directly in the browser or through the downloadable client. The lobby lists games by RTP percentage, stake range and volatility so players can filter according to their bankroll. Pay-tables appear on the game screen before the first deal, allowing immediate comparison. Spiidi Casino updates its selection when new certified titles are released, and players can review the full list on the dedicated video poker page without leaving the main site.</p>
+<h2>How Video Poker Differs from Slot Machines</h2>
+<p>Video poker requires a decision after the initial five-card deal, whereas slot machines complete each spin without player input. The decision to hold or discard cards directly affects the outcome, and strategy charts list the statistically best action for every possible hand. Because the outcome is determined by both the random deal and the player's choices, the long-term return depends on correct play. Slot machines, by contrast, rely solely on the random number generator and fixed reel mathematics.</p>
+
+<h2>Banking Options and Processing Times</h2>
+<p>Spiidi Casino supports Visa, Mastercard, Maestro, Apple Pay, bank transfer and several e-wallets including PayPal, Skrill and Neteller. Card deposits appear instantly, while bank transfers typically clear within one to three working days. E-wallet deposits process immediately, and withdrawals to the same method usually complete within 24 hours after verification. The minimum deposit across all methods is £10, and the maximum per transaction varies by provider; players can view current limits on the cashier page.</p>
+<p>Verification requires a government-issued photo ID and proof of address dated within the last three months. Once documents are approved, the status remains valid for twelve months unless the account shows unusual activity. The site uses 128-bit SSL encryption for all transactions, and the payment processors are PCI-DSS compliant. Players can set deposit, loss and session limits directly from the cashier, and these controls cannot be overridden until the chosen period expires.</p>
+<h2>Licensing, Security and Fairness Standards</h2>
+<p>Spiidi Casino operates under a UK Gambling Commission licence, which requires annual audits of game fairness and financial controls. The commission publishes the licence number on the homepage footer, and players can verify the status through the official register. In addition, the site displays seals from eCOGRA and iTech Labs confirming that the random number generators have passed statistical testing.</p>
+<p>Account security includes mandatory two-factor authentication at login and withdrawal stages. Players can also enable biometric login on supported mobile devices. The operator maintains a dedicated security team that monitors for unusual patterns, and any suspected breach triggers an immediate account lock followed by direct contact from support. All personal data is stored in encrypted databases located within the European Economic Area, in line with GDPR requirements.</p>
+<h2>Mobile Play and Cross-Device Compatibility</h2>
+<p>The mobile site uses responsive design that adapts to screen sizes from 4 inches upward. All video poker titles run in HTML5, eliminating the need for Flash or additional downloads. Touch controls replace mouse clicks, and the hold or discard buttons enlarge automatically when the device is held in portrait mode. The layout preserves the pay-table visibility without requiring horizontal scrolling.</p>
+<p>Players can switch between desktop and mobile without losing game progress because accounts are cloud-based. The cashier, promotions and responsible gambling tools remain accessible on every device. Spiidi Casino tests new titles on the latest iOS and Android operating systems before release, and the support team publishes a compatibility list that is updated quarterly. Battery usage is minimised through optimised graphics settings that players can adjust in the game menu.</p>
+<h2>Strategy Charts and Optimal Play</h2>
+<p>Strategy charts translate probability tables into simple hold or discard instructions for every five-card combination. The charts rank hands by expected value, placing royal flush and straight flush at the top and low pairs or unsuited high cards at the bottom. Players who memorise the first few lines already reduce the house edge by more than half, while full mastery brings the return to the theoretical maximum listed on the pay-table.</p>
+<p>At Spiidi Casino each video poker title includes an on-screen reference chart that players can toggle during practice mode. The chart updates dynamically when the pay-table changes, preventing errors caused by outdated printed sheets. Regular review sessions in demo mode help players internalise new variants without financial risk, and the site records the number of hands played in practice so users can track improvement over time.</p>
+<ul>
+<li>Always hold any paying pair or better before considering draws.</li>
+<li>Keep four cards to a flush or straight when the pay-table awards at least nine coins for a full house.</li>
+<li>Discard unsuited high cards if they block a straight or flush draw with higher expected value.</li>
+<li>Never break a winning hand to chase a royal flush unless the pay-table pays at least 800 coins for the royal.</li>
+</ul>
+<h2>Responsible Gambling Tools and Player Controls</h2>
+<p>Spiidi Casino integrates deposit limits, reality checks and self-exclusion options directly into the account dashboard. A player can set a daily, weekly or monthly deposit cap that cannot be increased until the period ends. Reality checks interrupt play at chosen intervals and display the elapsed time and net position. Self-exclusion can be activated for six months, one year or five years, during which the account remains closed and marketing messages are suppressed.</p>
+<p>The site also provides a link to the national self-exclusion register GamStop. When a player registers with GamStop, the exclusion applies across all UK-licensed operators, including Spiidi Casino. The operator funds the BeGambleAware charity and displays its helpline number on every page. Support staff receive annual training on identifying signs of problem gambling and directing players to external resources when appropriate.</p>
+<h3>Do I need to download software to play video poker at Spiidi Casino?</h3>
+<p>No download is required. All titles run in the browser using HTML5 technology on desktop and mobile devices. A stable internet connection is sufficient, and the games load within a few seconds on standard broadband speeds.</p>
+<h3>What is the minimum age to open an account?</h3>
+<p>Players must be at least 18 years old. The site verifies age during registration using electronic checks, and accounts remain restricted until identity documents are approved.</p>
+<h3>How long does a withdrawal take after verification?</h3>
+<p>E-wallet withdrawals usually complete within 24 hours. Card and bank transfer withdrawals can take one to three working days depending on the provider and any additional security checks.</p>
+<h3>Can I change my deposit limit after setting it?</h3>
+<p>Deposit limits can be reduced immediately. Increases require a 24-hour waiting period and confirmation through email or two-factor authentication to prevent impulsive changes.</p>
